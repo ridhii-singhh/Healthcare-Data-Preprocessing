@@ -1,0 +1,25 @@
+task,,model,windows,MAE,RMSE,median_AE,r
+HR (BPM),0,mean,981,9.826,12.678,7.617,-0.25
+HR (BPM),1,reflective_no_acc,981,5.938,9.594,3.009,0.644
+HR (BPM),2,reflective_only,981,5.884,9.675,2.992,0.637
+HR (BPM),3,transmissive_only,981,6.94,10.881,3.38,0.531
+HR (BPM),4,teacher,981,5.852,9.436,3.019,0.654
+HR (BPM),5,student_distilled,981,6.089,9.721,3.118,0.63
+SpO2 (%),0,mean,986,1.839,2.754,1.359,-0.155
+SpO2 (%),1,reflective_no_acc,986,2.11,3.18,1.304,0.196
+SpO2 (%),2,reflective_only,986,2.136,3.148,1.474,0.187
+SpO2 (%),3,transmissive_only,986,2.064,2.849,1.527,0.188
+SpO2 (%),4,teacher,986,2.011,2.83,1.487,0.31
+SpO2 (%),5,student_distilled,986,2.065,2.964,1.375,0.228
+SBP (mmHg),0,mean,99,15.432,18.304,16.705,-0.483
+SBP (mmHg),1,reflective_no_acc,99,15.661,18.678,14.079,0.189
+SBP (mmHg),2,reflective_only,99,15.241,18.059,14.144,0.235
+SBP (mmHg),3,transmissive_only,99,14.983,17.938,14.725,0.32
+SBP (mmHg),4,teacher,99,15.17,18.039,14.695,0.287
+SBP (mmHg),5,student_distilled,99,14.62,16.911,13.564,0.302
+DBP (mmHg),0,mean,99,8.71,10.684,7.397,-0.541
+DBP (mmHg),1,reflective_no_acc,99,9.047,11.104,8.265,-0.01
+DBP (mmHg),2,reflective_only,99,9.15,11.266,6.787,0.117
+DBP (mmHg),3,transmissive_only,99,8.264,10.545,7.512,0.209
+DBP (mmHg),4,teacher,99,8.518,10.604,7.178,0.184
+DBP (mmHg),5,student_distilled,99,8.454,10.489,7.786,0.101

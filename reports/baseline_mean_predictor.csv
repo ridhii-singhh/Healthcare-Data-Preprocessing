@@ -1,0 +1,6 @@
+label,windows,MAE_mean_predictor,RMSE_mean_predictor
+hr,994,10.05,12.92
+resp_rr,1014,3.62,4.66
+spo2,998,1.84,2.76
+BP_sys,99,15.43,18.3
+BP_dia,99,8.71,10.68

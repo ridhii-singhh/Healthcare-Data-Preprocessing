@@ -6,3 +6,16 @@ __pycache__/
 *.pyc
 *.zip
 *.pkl
+# Never upload datasets
+data/
+*.csv.gz
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+.venv/

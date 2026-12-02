@@ -1,0 +1,7 @@
+task,motion,windows,MAE_ring1_reflective,MAE_ring2_transmissive,gap(r1-r2)
+HR (BPM),low,344.0,4.206,10.299,-6.093
+HR (BPM),mid,346.0,7.244,11.717,-4.473
+HR (BPM),high,304.0,21.85,21.468,0.382
+SpO2 (%),low,343.0,1.818,2.052,-0.234
+SpO2 (%),mid,337.0,2.174,2.09,0.084
+SpO2 (%),high,306.0,1.7,1.589,0.111

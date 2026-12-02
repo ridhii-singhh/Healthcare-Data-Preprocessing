@@ -1,0 +1,9 @@
+Experiment,Label,windows,MAE_ring1_reflective,MAE_ring2_transmissive,gap(r1-r2),r_ring1,r_ring2
+Daily,MISSING,30.0,21.913,22.754,-0.841,-0.444,0.058
+Daily,shaking_head,1.0,0.377,0.377,0.0,,
+Daily,sitting,272.0,8.391,13.409,-5.018,0.236,0.253
+Daily,sync,6.0,16.893,18.052,-1.16,0.508,0.401
+Daily,talking,18.0,3.791,11.264,-7.472,0.615,0.147
+Health,deepsquat,86.0,42.694,42.498,0.196,-0.226,-0.132
+Health,sitting,313.0,4.799,7.705,-2.906,0.633,0.421
+Health,spo2,268.0,8.628,12.744,-4.115,0.459,0.171

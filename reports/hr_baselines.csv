@@ -1,0 +1,17 @@
+ring,method,motion,windows,MAE,median_AE,within5BPM_%
+Ring1 reflective,plain,low,344,4.21,1.35,88.95
+Ring1 reflective,plain,mid,346,7.24,1.53,82.95
+Ring1 reflective,plain,high,304,21.85,7.13,47.04
+Ring1 reflective,plain,ALL,994,10.66,1.75,74.04
+Ring1 reflective,acc-aware,low,344,4.4,1.37,88.66
+Ring1 reflective,acc-aware,mid,346,7.02,1.46,83.82
+Ring1 reflective,acc-aware,high,304,19.75,5.8,48.03
+Ring1 reflective,acc-aware,ALL,994,10.01,1.76,74.55
+Ring2 transmissive,plain,low,344,10.3,1.65,75.0
+Ring2 transmissive,plain,mid,346,11.72,2.15,69.08
+Ring2 transmissive,plain,high,304,21.47,8.57,45.39
+Ring2 transmissive,plain,ALL,994,14.21,2.34,63.88
+Ring2 transmissive,acc-aware,low,344,10.26,1.65,75.0
+Ring2 transmissive,acc-aware,mid,346,11.71,2.23,68.5
+Ring2 transmissive,acc-aware,high,304,19.11,5.15,48.36
+Ring2 transmissive,acc-aware,ALL,994,13.47,2.32,64.59
